@@ -1,3 +1,10 @@
+// Ember Coast Grand Prix — my entry for the best racing game bounty.
+// A 3-lap, top-down circuit racer: four cars chase a chequered finish line
+// around a coastal track, with a live lap counter, speed readout, and lap
+// times after every crossing. The game itself lives in game/ as plain static
+// files (index.html plus its modules) and its screenshots live in
+// screenshots/; this program copies both into the output directory and writes
+// dossier.json, the summary the judge reads, using the vendored make.fun library.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
